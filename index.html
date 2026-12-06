@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NOONAFLIX</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header" id="header">
+      <a class="logo" href="#top">NOONAFLIX</a>
+      <form class="search" id="search-form" role="search">
+        <label class="visually-hidden" for="search-input">영화 검색</label>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="제목 검색"
+          autocomplete="off"
+        />
+      </form>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="hero" hidden>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="hero-kicker">지금 상영 중</p>
+          <h1 id="hero-title"></h1>
+          <p class="hero-meta" id="hero-meta"></p>
+          <p class="hero-overview" id="hero-overview"></p>
+          <button class="btn btn-primary" id="hero-detail" type="button">
+            상세정보
+          </button>
+        </div>
+      </section>
+
+      <div class="status" id="status" role="status">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>영화를 불러오는 중...</p>
+      </div>
+
+      <div id="rows"></div>
+    </main>
+
+    <div class="modal" id="modal" hidden>
+      <div class="modal-backdrop" data-close="true"></div>
+      <div
+        class="modal-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+      >
+        <button class="modal-close" type="button" data-close="true" aria-label="닫기">
+          ×
+        </button>
+        <div class="modal-banner" id="modal-banner"></div>
+        <div class="modal-body">
+          <img class="modal-poster" id="modal-poster" alt="" />
+          <div>
+            <h2 id="modal-title"></h2>
+            <p class="modal-original" id="modal-original"></p>
+            <p class="hero-meta" id="modal-meta"></p>
+            <p class="modal-genres" id="modal-genres"></p>
+            <p class="modal-overview" id="modal-overview"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
